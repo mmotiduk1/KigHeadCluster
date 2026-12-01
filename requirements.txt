@@ -1,0 +1,11 @@
+# Install the matching torch / torchvision wheels first. See Install-CPU.bat and Install-NVIDIA.bat.
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.6.1
+Pillow==11.3.0
+PySide6-Essentials==6.8.3
+transformers==4.53.3
+safetensors==0.5.3
+huggingface-hub==0.33.4
+modelscope==1.28.0
+requests==2.32.5
